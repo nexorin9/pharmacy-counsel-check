@@ -1,0 +1,105 @@
+/* tokens.css — 由 scripts/build_theme.py 从 design-system/default/tokens.json 生成。
+ * 请改令牌真源，不要手改本文件。硬约束：uis/UI_BASELINE.md
+ * 字号用 rem（1rem = 16px = 12pt），间距与圆角用 px。
+ */
+
+:root {
+  --color-primary: #0F6C63;
+  --color-primary-hover: #0B5951;
+  --color-primary-active: #094A43;
+  --color-primary-subtle: #E6F2F0;
+  --color-on-primary: #FFFFFF;
+  --color-bg-page: #F7F8F8;
+  --color-bg-card: #FFFFFF;
+  --color-bg-muted: #EEF1F2;
+  --color-bg-subtle: #FAFBFB;
+  --color-border: #E3E7EA;
+  --color-border-strong: #CDD4D9;
+  --color-text-primary: #1A1F24;
+  --color-text-secondary: #5B6670;
+  --color-text-placeholder: #98A2AC;
+  --color-text-inverse: #FFFFFF;
+  --color-success: #067647;
+  --color-success-bg: #E7F5EE;
+  --color-warning: #B54708;
+  --color-warning-bg: #FDF2E6;
+  --color-danger: #B42318;
+  --color-danger-bg: #FDEEEC;
+  --color-info: #175CD3;
+  --color-info-bg: #E9F0FC;
+  --color-ring: #0B5951;
+  --color-ring-on-primary: #FFFFFF;
+  --color-shadow-card: 0 1px 2px rgba(16,24,40,0.06);
+  --color-shadow-popover: 0 8px 24px rgba(16,24,40,0.12);
+  --verdict-hit: #067647;
+  --verdict-miss: #B42318;
+  --verdict-conflict: #B54708;
+  --verdict-unknown: #175CD3;
+  --font-sans: -apple-system, BlinkMacSystemFont, "PingFang SC", "HarmonyOS Sans SC", "Source Han Sans SC", "Microsoft YaHei", system-ui, sans-serif;
+  --font-sansQt: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Heiti SC", Arial;
+  --font-mono: ui-monospace, "SF Mono", Menlo, Consolas, "Courier New", monospace;
+  --font-monoQt: Menlo, Consolas, "Courier New", monospace;
+  --font-size-2xs: 0.6667rem;
+  --font-size-xs: 0.75rem;
+  --font-size-sm: 0.8333rem;
+  --font-size-base: 0.875rem;
+  --font-size-lg: 1rem;
+  --font-size-xl: 1.25rem;
+  --font-size-2xl: 1.625rem;
+  --font-size-3xl: 2rem;
+  --font-weight-regular: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --line-height-heading: 1.25;
+  --line-height-body: 1.5;
+  --line-height-table: 1.35;
+  --line-height-metric: 1.1;
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --radius-xs: 2px;
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 8px;
+  --radius-xl: 12px;
+  --radius-pill: 16px;
+  --size-control-sm: 32px;
+  --size-control: 36px;
+  --size-control-lg: 44px;
+  --size-row: 36px;
+  --size-row-compact: 32px;
+  --size-row-clickable: 44px;
+  --size-header: 40px;
+  --size-sidebar: 240px;
+  --size-content-max: 1280px;
+  --size-icon-sm: 14px;
+  --size-icon: 16px;
+  --size-icon-lg: 20px;
+  --duration-1: 120ms;
+  --duration-2: 180ms;
+  --duration-3: 240ms;
+  --duration-4: 320ms;
+  --easing-enter: cubic-bezier(.2,.8,.2,1);
+  --easing-exit: cubic-bezier(.4,0,1,1);
+  --easing-move: ease-in-out;
+  --opacity-disabled: 0.45;
+  --opacity-muted: 0.72;
+  --motion-reduced: 0ms;
+}
+
+/* 降级：用户系统开启「减少动态效果」时，所有动效时长归零，只保留透明度变化。
+ * Qt 端等价实现见 pharmcounsel/ui/theme.py 的 reduced_motion()（读取 --motion-reduced）。
+ */
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    ----duration-1: 0ms;
+    ----duration-2: 0ms;
+    ----duration-3: 0ms;
+    ----duration-4: 0ms;
+  }
+}

@@ -1,0 +1,7 @@
+drug_code,daily_times,dose_value,dose_unit,dose_tolerance,course_days,course_long_term,storage_points,note
+XJ0101AMXICJ025SH000123,3,2,粒,0,3,,阴凉干燥|密封,青霉素类
+XJ0102KFXCPC025SH000456,2,1,片,0,7,,阴凉干燥|避光,头孢菌素类
+XC0801XSTACJ080SH000789,1,1,粒,0,,是,阴凉干燥|避光,血管紧张素Ⅱ受体拮抗剂
+XC0801XBDPPC030SH000321,1,1,片,0,,是,阴凉干燥|避光,钙通道阻滞剂
+XC0902EJGLPC050SH000654,2,1,片,0,,是,阴凉干燥,双胍类
+XR0502VBBPC100SH000777,1,1,片,0,,是,阴凉干燥,维生素B₂类
